@@ -79,7 +79,7 @@ public final class SpawnHandler {
 				case "name_visible" -> mob.setCustomNameVisible(on);
 				case "silent" -> mob.setSilent(on);
 				case "glowing" -> mob.setGlowingTag(on);
-				case "invulnerable" -> mob.setInvulnerable(on);
+				case "invulnerable" -> mob.setPermanentlyInvulnerable(on);
 				case "no_ai" -> mob.setNoAi(on);
 				case "no_gravity" -> mob.setNoGravity(on);
 				case "can_pick_up_loot" -> mob.setCanPickUpLoot(on);
