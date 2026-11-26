@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "mobforge",
+	"version": "${version}",
+	"name": "MobForge",
+	"description": "Personaliza mobs al aparecer y crea items propios mediante comandos.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": { "main": ["dev.mobforge.MobForge"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
